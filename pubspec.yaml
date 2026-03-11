@@ -1,0 +1,24 @@
+name: csc_333_bus_scheduling_system
+description: A digital danfo bus scheduling app.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # These are the missing tools causing your errors
+  provider: ^6.0.0
+  qr_flutter: ^4.1.0
+  intl: ^0.18.0
+  google_fonts: ^5.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
